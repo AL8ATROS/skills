@@ -1,17 +1,7 @@
 # Skills
 
-Agent skills from things I've actually done. I'm David Wilewski, and I work at Screen Studio.
-
-## Install
+- [claim-web-domain](skills/claim-web-domain/SKILL.md): get a .web domain before it opens to everyone.
 
 ```bash
-npx skills@latest add AL8ATROS/skills
+npx skills add AL8ATROS/skills
 ```
-
-## Reference
-
-- **claim-web-domain**: Gets you a .web domain before it opens to everyone. Works out which early window you qualify for (Sunrise if you hold a trademark, Priority Access if you own the matching .com) and walks you through it, including the catches that make people miss it.
-
-## License
-
-None. Do whatever you want with it.
